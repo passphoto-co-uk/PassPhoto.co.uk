@@ -1,0 +1,9 @@
+{
+  "name": "PassPhoto.co.uk",
+  "short_name": "PassPhoto",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "description": "AI Passport Photo Studio & Pure White 6x4 Print Sheet"
+}
